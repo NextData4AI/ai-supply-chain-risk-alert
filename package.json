@@ -1,0 +1,38 @@
+{
+  "name": "supply-chain-intelligence",
+  "version": "1.0.0",
+  "description": "全球供应链洞察与风险预警 AI 应用",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "license": "PRIVATE",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agent-runtime": "^3.1010.0",
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "node-cron": "^4.2.1",
+    "pg": "^8.20.0",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.3",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "^11.13.0",
+    "@types/node": "^25.5.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/pg": "^8.18.0",
+    "fast-check": "^4.6.0",
+    "msw": "^2.12.13",
+    "vitest": "^4.1.0"
+  }
+}
